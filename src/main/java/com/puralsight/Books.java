@@ -12,4 +12,5 @@ public class Books {
     public class Book {
         private int bookID;
         private String title;
+        private int authorID;
 
