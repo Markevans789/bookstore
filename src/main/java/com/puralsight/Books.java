@@ -7,3 +7,7 @@ public class Books {
     private int genreID;
     private double price;
     private Object publicationYear;
+    private Object stockQuantity;
+
+    public class Book {
+        private int bookID;
