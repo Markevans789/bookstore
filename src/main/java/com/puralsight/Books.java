@@ -16,3 +16,8 @@ public class Books {
         private int genreID;
         private double price;
         private int publicationyear;
+        private int stockquantity;
+
+    }
+
+    public void Book(int bookID, String title, int authorID, int genreID, double price, int publicationyear, int stockquantity) {
