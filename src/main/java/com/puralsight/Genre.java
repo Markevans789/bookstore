@@ -12,5 +12,9 @@ public class Genre {
         return genreID;
     }
 
+    public String getName() {
+        return name;
+    }
+}
 
 
