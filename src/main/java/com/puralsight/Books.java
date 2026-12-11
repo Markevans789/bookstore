@@ -5,3 +5,4 @@ public class Books {
     private String title;
     private int authorID;
     private int genreID;
+    private double price;
