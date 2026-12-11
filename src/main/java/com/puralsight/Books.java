@@ -6,3 +6,4 @@ public class Books {
     private int authorID;
     private int genreID;
     private double price;
+    private Object publicationYear;
