@@ -27,4 +27,6 @@ public class Books {
         this.authorID = authorID;
         this.genreID = genreID;
         this.price = price;
+        this.publicationYear = publicationYear;
+
 
