@@ -11,3 +11,4 @@ public class Author {
 
         this.country = country;
 
+        this.firstName = firstName;
