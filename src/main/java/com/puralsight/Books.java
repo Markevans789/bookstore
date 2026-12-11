@@ -23,4 +23,5 @@ public class Books {
     public void Book(int bookID, String title, int authorID, int genreID, double price, int publicationyear, int stockquantity) {
 
         this.bookID = bookID;
-
+        this.title = title;
+        this.authorID = authorID;
