@@ -5,4 +5,5 @@ public class Author {
     private String firstName;
     private String lastName;
     private String country;
-}
+
+    public Author(int authorID, String firstName, String lastName, String country) {
