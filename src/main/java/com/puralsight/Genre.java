@@ -7,3 +7,10 @@ public class Genre {
         this.genreID = genreID;
         this.name = name;
     }
+
+    public int getGenreId() {
+        return genreID;
+    }
+
+
+
