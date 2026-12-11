@@ -7,3 +7,4 @@ public class Author {
     private String country;
 
     public Author(int authorID, String firstName, String lastName, String country) {
+        this.authorID = authorID;
